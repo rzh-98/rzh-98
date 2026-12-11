@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zihao Ren — Doctoral student at the School of Information and Communication Engineering, UESTC, Chengdu.">
+  <title>Zihao Ren · rzh-98</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/theme.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var lang = "en";
+      try {
+        var query = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("lang");
+        if (query === "zh" || query === "en") lang = query;
+        else if (saved === "zh" || saved === "en") lang = saved;
+        else if ((navigator.language || "").toLowerCase().indexOf("zh") === 0) lang = "zh";
+      } catch (error) {}
+      root.dataset.lang = lang;
+      root.lang = lang === "zh" ? "zh-CN" : "en";
+      setTimeout(function () { root.classList.add("i18n-ready"); }, 1500);
+    })();
+  </script>
+</head>
+<body>
+  <main class="paper-page" id="top">
+    <header class="paper-header" aria-labelledby="page-title">
+      <div class="manuscript-meta">
+        <span class="manuscript-brand">
+          <img src="assets/favicon.svg" alt="" width="22" height="22">
+          <span>rzh-98</span>
+        </span>
+        <span class="meta-right">
+          <span class="manuscript-date" data-today></span>
+          <span class="lang-switch" role="group" aria-label="Language / 语言">
+            <button type="button" data-set-lang="en" lang="en">EN</button>
+            <button type="button" data-set-lang="zh" lang="zh-CN">中文</button>
+          </span>
+        </span>
+      </div>
+
+      <div class="paper-header-body">
+        <div class="paper-header-text">
+          <a class="status-banner" href="#publications">
+            <span data-i18n="banner.text"><strong>New</strong> · “Reconstruction as Refinement” accepted to AAAI 2027</span>
+            <span aria-hidden="true" data-i18n="banner.cta">Read →</span>
+          </a>
+          <h1 id="page-title" data-i18n="name">Zihao Ren</h1>
+          <p class="paper-subtitle" data-i18n="subtitle">Doctoral student at the School of Information and Communication Engineering, University of Electronic Science and Technology of China.</p>
+
+          <div class="paper-byline">
+            <div class="paper-authors" role="group" aria-label="Current status" data-i18n-attr="aria-label:byline.aria">
+              <span class="paper-author" data-i18n="byline.role">Doctoral Student</span>
+              <span class="paper-author" data-i18n="byline.school">UESTC</span>
+              <span class="paper-author" data-i18n="byline.city">Chengdu, China</span>
+            </div>
+            <div class="paper-author-details">
+              <p class="paper-affiliation" data-i18n="byline.dept">School of Information and Communication Engineering</p>
+              <a class="paper-code-link" href="https://github.com/rzh-98" aria-label="GitHub profile" data-i18n-attr="aria-label:github.aria">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.28-.36 6.72-1.61 6.72-7.25A5.65 5.65 0 0 0 19.22 3.3 5.3 5.3 0 0 0 19.13 0S17.95-.36 15 1.48a13.38 13.38 0 0 0-7 0C5.05-.36 3.87 0 3.87 0a5.3 5.3 0 0 0-.09 3.3 5.65 5.65 0 0 0-1.5 3.95c0 5.63 3.44 6.88 6.72 7.25A4.8 4.8 0 0 0 8 18v4"/>
+                  <path d="M9 18c-4.51 2-5-2-7-2"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="paper-teaser" role="region" aria-label="Interactive pixel world" data-i18n-attr="aria-label:hero.region">
+      <figure class="paper-hero">
+        <div class="pixel-stage">
+          <canvas id="pixel-world" aria-label="An animated cellular automaton in the ARC color palette. Click to seed new cells." data-i18n-attr="aria-label:hero.canvas"></canvas>
+          <div class="pixel-hud" aria-hidden="true">
+            <span><span data-i18n="hud.step">Step</span> <b data-hud-step>0</b></span>
+            <span><span data-i18n="hud.alive">Alive</span> <b data-hud-alive>0</b></span>
+          </div>
+        </div>
+        <figcaption>
+          <span data-i18n="hero.caption">Fig. 0 — A tiny interactive world. Click or drag to seed cells; colors encode age.</span>
+          <span class="pixel-controls">
+            <button type="button" data-world="toggle">Pause</button>
+            <button type="button" data-world="reset" data-i18n="hero.reset">Reset</button>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <article class="paper" aria-labelledby="page-title">
+      <nav class="section-rail" aria-label="Sections" data-i18n-attr="aria-label:rail.aria">
+        <a href="#publications" data-i18n="rail.publications"><span aria-hidden="true">1.</span>Publications</a>
+        <a href="#projects" data-i18n="rail.projects"><span aria-hidden="true">2.</span>Projects</a>
+        <a href="#now" data-i18n="rail.now"><span aria-hidden="true">3.</span>Now</a>
+        <a href="#contact" data-i18n="rail.contact"><span aria-hidden="true">4.</span>Contact</a>
+        <span class="lang-switch lang-switch--light" role="group" aria-label="Language / 语言">
+          <button type="button" data-set-lang="en" lang="en">EN</button>
+          <button type="button" data-set-lang="zh" lang="zh-CN">中文</button>
+        </span>
+      </nav>
+
+      <div class="article-opening">
+        <div class="paper-section-body">
+          <p data-i18n="intro.hello">Hi, I'm Zihao Ren.</p>
+          <p data-i18n="intro.identity">I'm a <strong>doctoral student</strong> at the School of Information and Communication
+          Engineering, <strong>University of Electronic Science and Technology of China (UESTC)</strong>,
+          based in Chengdu.</p>
+          <p data-i18n="intro.page">This page collects my publications, open-source projects, and recent updates.
+          I enjoy building things, from research code to everyday tools, and I'm always
+          happy to meet people working on interesting problems.</p>
+        </div>
+      </div>
+
+      <div class="stat-grid" role="list" aria-label="At a glance" data-i18n-attr="aria-label:stats.aria">
+        <div class="stat" role="listitem"><span class="stat-label" data-i18n="stats.status.label">Status</span><strong data-i18n="stats.status.value">Doctoral</strong><span class="stat-note" data-i18n="stats.status.note">student, in progress</span></div>
+        <div class="stat" role="listitem"><span class="stat-label" data-i18n="stats.school.label">School</span><strong data-i18n="stats.school.value">UESTC</strong><span class="stat-note" data-i18n="stats.school.note">Information &amp; Communication Eng.</span></div>
+        <div class="stat" role="listitem"><span class="stat-label" data-i18n="stats.city.label">Based in</span><strong data-i18n="stats.city.value">Chengdu</strong><span class="stat-note" data-i18n="stats.city.note">Sichuan, China · UTC+8</span></div>
+        <div class="stat" role="listitem"><span class="stat-label" data-i18n="stats.latest.label">Latest</span><strong>AAAI 2027</strong><span class="stat-note" data-i18n="stats.latest.note">paper accepted</span></div>
+      </div>
+
+      <section class="paper-section" aria-labelledby="publications">
+        <header class="paper-section-heading"><span class="section-number" aria-hidden="true">1.</span><h2 id="publications" data-i18n="pubs.title">Publications</h2></header>
+        <div class="paper-section-body">
+          <ol class="pub-list">
+            <li class="pub">
+              <figure class="pub-figure">
+                <svg class="method-thumb" viewBox="0 0 144 144" width="160" height="160" role="img" aria-labelledby="method-desc">
+                  <title id="method-desc" data-i18n="pubs.canvas">Planning CT initializes a patient-specific Gaussian prior. PGGR refines it using controlled projections, or AAGR adapts it using real CBCT, to produce the treatment-day CT.</title>
+                  <image href="assets/planning-ct.png" x="13" y="8" width="48" height="42"/>
+                  <image href="assets/gaussian-prior.png" x="83" y="8" width="48" height="42"/>
+                  <path class="thumb-line" d="M59 30h21m-4-4 4 4-4 4"/>
+                  <text x="37" y="62" data-i18n="pubs.planShort">pCT</text>
+                  <text x="107" y="62" data-i18n="pubs.priorShort">Gplan prior</text>
+                  <path class="thumb-line" d="M107 66v13m0-8H37v8M37 102v9h70v-9m-35 9v8m-3-3 3 3 3-3"/>
+                  <g class="thumb-branch thumb-pggr">
+                    <rect x="8" y="80" width="58" height="22" rx="3"/>
+                    <text x="37" y="95">PGGR</text>
+                  </g>
+                  <g class="thumb-branch thumb-aagr">
+                    <rect x="78" y="80" width="58" height="22" rx="3"/>
+                    <text x="107" y="95">AAGR</text>
+                  </g>
+                  <text x="72" y="135" data-i18n="pubs.adaptedShort">Adapted CT</text>
+                </svg>
+              </figure>
+              <div class="pub-body">
+                <div class="pub-badges">
+                  <span class="pub-venue">AAAI 2027</span>
+                  <span class="pub-flag" data-i18n="pubs.accepted">Accepted</span>
+                </div>
+                <h3 class="pub-title">Reconstruction as Refinement: Prior-Guided Gaussian Refinement for Test-Time Adaptive CT</h3>
+                <p class="pub-authors"><strong class="pub-me">Zihao Ren</strong>, Shuyuan Zhu, Feiyu Chen, Yu Liu, Jiamu Hu, Yanxin Huang, Xianliang Wang, Shun Lu</p>
+                <p class="pub-meta" data-i18n="pubs.venue">The 41st AAAI Conference on Artificial Intelligence (AAAI-27)</p>
+                <div class="pub-links">
+                  <span class="pub-link is-pending" title="Link coming soon" data-i18n="pubs.paper" data-i18n-attr="title:pubs.soonTitle">Paper · soon</span>
+                  <span class="pub-link is-pending" title="Link coming soon" data-i18n="pubs.code" data-i18n-attr="title:pubs.soonTitle">Code · soon</span>
+                  <a class="pub-link" href="#cite">BibTeX</a>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="paper-section" aria-labelledby="projects">
+        <header class="paper-section-heading"><span class="section-number" aria-hidden="true">2.</span><h2 id="projects" data-i18n="projects.title">Projects</h2></header>
+        <div class="paper-section-body">
+          <p data-i18n="projects.lead">Selected work. Each row links to its repository.</p>
+          <div class="results-table-wrap">
+            <table class="results-table">
+              <thead>
+                <tr><th scope="col" data-i18n="projects.col.name">Project</th><th scope="col" data-i18n="projects.col.stack">Stack</th><th scope="col" data-i18n="projects.col.desc">What it does</th><th scope="col" data-i18n="projects.col.status">Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a class="result-task" href="https://github.com/rzh-98/Hostlane"><span class="result-swatch" style="--swatch: var(--red)"></span><span class="result-task-id">Hostlane</span></a></td>
+                  <td><span class="tag">Rust</span></td>
+                  <td data-i18n="projects.hostlane">SSH runtime for your own agents: exec, files, tunnels, and port management on remote servers. No LLM inside; the server only needs <code>sshd</code>.</td>
+                  <td><span class="result-status is-active" data-i18n="status.active">Active</span></td>
+                </tr>
+                <tr>
+                  <td><a class="result-task" href="https://github.com/rzh-98/Desktop-Starter"><span class="result-swatch" style="--swatch: var(--blue)"></span><span class="result-task-id">Desktop-Starter</span></a></td>
+                  <td><span class="tag">TypeScript</span></td>
+                  <td data-i18n="projects.desktop">A reusable Electron + React + TypeScript desktop app template with a compact design system (Tailwind CSS 4, Radix UI).</td>
+                  <td><span class="result-status is-active" data-i18n="status.active">Active</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="paper-section" aria-labelledby="now">
+        <header class="paper-section-heading"><span class="section-number" aria-hidden="true">3.</span><h2 id="now" data-i18n="now.title">Now</h2></header>
+        <div class="paper-section-body">
+          <ol class="timeline">
+            <li><span class="timeline-date">AAAI-27</span><div data-i18n="now.paper"><strong>Reconstruction as Refinement</strong> — accepted to AAAI 2027. <a href="#publications">See the paper entry</a>.</div></li>
+            <li><span class="timeline-date" data-i18n="now.nowLabel">Now</span><div data-i18n="now.hostlane"><strong>Hostlane</strong> — hardening the remote runtime: tunnels, port management, and a cleaner agent-facing API.</div></li>
+            <li><span class="timeline-date" data-i18n="now.recentLabel">Recently</span><div data-i18n="now.desktop"><strong>Desktop-Starter</strong> — released a compact Electron + React template with Tailwind CSS 4 and Radix UI.</div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="paper-section" aria-labelledby="contact">
+        <header class="paper-section-heading"><span class="section-number" aria-hidden="true">4.</span><h2 id="contact" data-i18n="contact.title">Contact</h2></header>
+        <div class="paper-section-body">
+          <p data-i18n="contact.lead">The best way to reach me is email. Feel free to say hi about research,
+          collaboration, or anything else.</p>
+          <div class="contact-row">
+            <a class="contact-link" href="mailto:renzihaocv@gmail.com"><span data-i18n="contact.email">Email</span>renzihaocv@gmail.com</a>
+            <a class="contact-link" href="https://github.com/rzh-98"><span>GitHub</span>github.com/rzh-98</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="paper-citation" aria-labelledby="cite-me" id="cite">
+        <h2 id="cite-me" data-i18n="cite.title">Cite my work</h2>
+        <figure class="citation-block">
+          <figcaption><span>BibTeX</span><button type="button" class="citation-copy" data-citation-copy>Copy</button></figcaption>
+          <pre><code>@inproceedings{ren2027reconstruction,
+  title     = {Reconstruction as Refinement: Prior-Guided {G}aussian Refinement for Test-Time Adaptive {CT}},
+  author    = {Ren, Zihao and Zhu, Shuyuan and Chen, Feiyu and Liu, Yu and Hu, Jiamu and Huang, Yanxin and Wang, Xianliang and Lu, Shun},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</code></pre>
+        </figure>
+      </section>
+    </article>
+
+    <footer class="paper-footer">
+      <span>© <span data-year>2026</span> <span data-i18n="footer.name">Zihao Ren</span></span>
+      <a href="#top" data-i18n="footer.top">Back to top</a>
+    </footer>
+  </main>
+  <script src="assets/i18n.js" defer></script>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
